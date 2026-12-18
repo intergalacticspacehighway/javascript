@@ -1,5 +1,15 @@
 # Change Log
 
+## 6.22.5
+
+### Patch Changes
+
+- Keep the last screen of Clerk's new UI components up, with its button pending, until the next page opens. Before, the card went blank while a slow page loaded. ([#11419](https://github.com/clerk/javascript/pull/11419)) by [@austincalvelage](https://github.com/austincalvelage)
+
+- Updated dependencies [[`0b2accd`](https://github.com/clerk/javascript/commit/0b2accd5fc291bbd28c4072e018c9db68f149ce1), [`06b5840`](https://github.com/clerk/javascript/commit/06b5840499d1afea3302977ada1a2e430d6c16e9), [`71c4951`](https://github.com/clerk/javascript/commit/71c49510fe430a84263552773bfd46a8465a07d4), [`8211829`](https://github.com/clerk/javascript/commit/82118290b53ceea5bcc7527fd60c8af77a5e4918), [`c3f070e`](https://github.com/clerk/javascript/commit/c3f070e1deac66f965ce2acf2f704716dc4a211f), [`4114322`](https://github.com/clerk/javascript/commit/4114322767bf8e54c46ee2dc8bd9c3b4c1069c21), [`86f5674`](https://github.com/clerk/javascript/commit/86f56745b2eb521a42acc7ca41b3659eb06b2a50)]:
+  - @clerk/mosaic@0.24.1
+  - @clerk/shared@4.55.1
+
 ## 6.22.4
 
 ### Patch Changes
